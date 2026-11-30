@@ -56,8 +56,8 @@
   programs.kopfrot = {
     enable = true;
     settings = {
-      vault_directory = "/home/eva/note";
-      template_directory = "/home/eva/note/shared/.templates/";
+      vault_directory = "/home/arthur/dump";
+      template_directory = "/home/arthur/dump/shared/.templates/";
     };
   };
 
