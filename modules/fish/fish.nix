@@ -14,6 +14,8 @@
         set -g fish_color_autosuggestion 9f94b0
       '';
     shellAbbrs = {
+      nef = ''ne fleeting "'';
+      net = ''ne task "'';
       nes = "ne --subdir shared";
       new = ''ne --subdir 'work' 'work_daily' "Work Daily Note $(date +%F)"'';
     };
