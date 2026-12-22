@@ -31,6 +31,7 @@ in
       # application specific inclusions/configurations
       (self + /modules/applications/configs/firefox-work.nix)
       (self + /modules/applications/configs/wireguard.nix)
+      ./soda.nix
     ];
 
   networking.hostName = "${hostname}"; # Define your hostname.
