@@ -10,7 +10,8 @@
     "xdg/kitty/kitty.conf".source = ./kitty.conf;
   };
   environment.etc = {
-    "xdg/kitty/themes/rose-pine-dawn.conf".source = ./rose-pine-dawn.conf;
+    "xdg/kitty/themes/frappe.conf".source = ./frappe.conf;
+
   };
 
   # kitty assumes the world has kitty, which is unfortunately not true
