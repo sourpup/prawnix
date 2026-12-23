@@ -54,17 +54,32 @@ in
           rules = [
             {
               kind = "domain";
-              name = "channels.nixos.org";
-              ports = "443";
-            }
-            {
-              kind = "domain";
               name = "github.com";
               ports = "443";
             }
             {
               kind = "domain";
+              name = "raw.githubusercontent.com";
+              ports = "443";
+            }
+            {
+              kind = "domain";
+              name = "crates.io";
+              ports = "443";
+            }
+            {
+              kind = "domain";
               name = "cache.nixos.org";
+              ports = "443";
+            }
+            {
+              kind = "domain";
+              name = "channels.nixos.org";
+              ports = "443";
+            }
+            {
+              kind = "domain";
+              name = "tarballs.nixos.org";
               ports = "443";
             }
             {
